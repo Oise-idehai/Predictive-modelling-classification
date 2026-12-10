@@ -26,13 +26,13 @@ Before modelling, the project checks dataset shape, missing values, duplicates, 
 
 ### Feature ranges
 
-![Feature ranges](screenshots/charts/02_feature_importance.png)
+![Feature ranges](02_feature_importance.png)
 
 The chemical variables have different numerical ranges. The exploratory analysis therefore informs the preprocessing/model choices.
 
 ### Feature association
 
-![Feature association](screenshots/charts/03_feature_association.png)
+![Feature association](03_feature_association.png)
 
 The analysis shows that several chemical measurements contain useful information for distinguishing cultivars.
 
@@ -50,13 +50,13 @@ Stratification helps preserve the class proportions in the training and test set
 
 ## 3. Classification Pipeline
 
-![Classification Pipeline](screenshots/code/03_pipeline.png)
+![Classification Pipeline](03_pipeline.png)
 
 The model is placed inside a Pipeline so the workflow remains reproducible and preprocessing/model fitting are handled consistently.
 
 ## 4. Parameter Grid and GridSearchCV
 
-![Parameter Grid](screenshots/charts/04_parameter_grid.png)
+![Parameter Grid](04_parameter_grid.png)
 
 The Random Forest parameter grid tests:
 
@@ -72,7 +72,7 @@ The search uses 5-fold stratified cross-validation and accuracy as the scoring m
 
 ## 5. The Important `grid.fit()` Step
 
-![GridSearchCV and grid.fit](screenshots/charts/05_gridsearch_fit.png)
+![GridSearchCV and grid.fit](05_gridsearch_fit.png)
 
 The GridSearchCV object must be fitted before its best parameters or predictions can be used:
 
@@ -90,7 +90,7 @@ grid.best_estimator_
 
 ## 6. Prediction
 
-![Prediction](screenshots/charts/06_prediction.png)
+![Prediction](06_prediction.png)
 
 The best fitted model is selected and used on the unseen test set:
 
@@ -110,11 +110,11 @@ The classifier is evaluated with:
 - Classification report
 - Confusion matrix
 
-![Evaluation code](screenshots/charts/metrics-confusion.png)
+![Evaluation code](metrics-confusion.png)
 
 ### Model performance
 
-![Model performance](screenshots/charts/04_model_performance.png)
+![Model performance](04_model_performance.png)
 
 
 
