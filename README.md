@@ -22,7 +22,7 @@ Before modelling, the project checks dataset shape, missing values, duplicates, 
 
 ### Class distribution
 
-![Class distribution](screenshots/charts/01_data-and-target.png)
+![Class distribution](screenshots/charts/01_data_and_target.png)
 
 ### Feature ranges
 
